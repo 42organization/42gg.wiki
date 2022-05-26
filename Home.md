@@ -9,4 +9,4 @@
 # 멘토링
 |날 짜|회 차|상 담  내 용|
 |-----|---|---|
-|22. 05. 26. (목)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-26.-(%EB%AA%A9)-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%A0%9C-1%ED%9A%8C">제 1회 </a> |[기 획] - 시나리오 기획 · 협업도구 · 기타|
+|22. 05. 26. (목)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-26.-(%EB%AA%A9)-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%A0%9C-1%ED%9A%8C">제 1회 </a> |[기 획] - 시나리오 · 문서화 작업 · 프레임워크|
