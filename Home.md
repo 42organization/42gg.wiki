@@ -5,6 +5,7 @@
 |22. 05. 25. (수)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-25.-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-2%ED%9A%8C">제 2회</a>|[기 획] - 시나리오 공유 |
 |22. 05. 26. (목)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-26.-(목)-회의록-제-3회">제 3회</a>|[기 획] - 멘토링 · 기능 모듈화 · 주요 기능 확정 |
 |22. 05. 27. (금)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-27.-(금)-회의록-제-4회">제 4회</a>|[기 획] - 기능 상세 |
+|22. 05. 31. (화)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-31.-(화)-회의록-제-5회">제 5회</a>|[기 획] - 프로토타입 공유 · 기능 상세 |
 
 
 # 멘토링
