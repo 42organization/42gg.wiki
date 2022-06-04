@@ -20,6 +20,7 @@
 - [API 화면별 설계](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84?node-id=0%3A1) 
 - [DB 설계(6/3)](https://www.erdcloud.com/d/2ogNFdJab2thjDKtT)
 - [Java 코딩 컨벤션](http://developer.gaeasoft.co.kr/development-guide/java-guide/java-coding-style-guide/)
+- [Server 환경설정](https://graceful-atom-bb0.notion.site/Cloud-ea04d4bb3efa4e0c8eb97eed144d161e)
 
 # 프론트앤드
 - [프로토타입](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42Ping-Pong?node-id=0%3A1)
