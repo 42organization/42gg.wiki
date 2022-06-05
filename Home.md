@@ -24,8 +24,6 @@
 - [Github 사용공유](https://copper-way-3a6.notion.site/Git-1802e374315f4ce7a25a8c2971e8c267)
 - [Java 코딩 컨벤션](http://developer.gaeasoft.co.kr/development-guide/java-guide/java-coding-style-guide/)
 
-<br> 
-
 > API 문서 설계
 - [API 화면별 설계 (06.03)](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84?node-id=0%3A1)
 - [API 문서 정리 (06.03)](https://copper-way-3a6.notion.site/1cf2994ed516477e8ba464ceeb15bd64?v=3d391ac4518a4a8bb3a14e4f8419ee92)
