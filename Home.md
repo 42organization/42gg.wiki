@@ -8,6 +8,7 @@
 |22. 05. 31. (화)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-31.-(화)-회의록-제-5회">제 5회</a>|[기 획] - 프로토타입 공유 · 기능 상세 |
 |22. 06. 02. (목)| <a href="https://github.com/42organization/42arcade/wiki/2022.-06.-02.-(목)-회의록-제-6회">제 6회</a>|[기 획] - api 공유 |
 
+<br>
 
 # 멘토링
 |날 짜|회 차|상 담  내 용|
@@ -15,10 +16,13 @@
 |22. 05. 26. (목)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-26.-(%EB%AA%A9)-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%A0%9C-1%ED%9A%8C">제 1회 </a> | 시나리오 작성 · 문서화 작업 · 프레임워크 사용|
 |22. 06. 03. (금)| <a href="https://github.com/42organization/42arcade/wiki/2022.-06.-03.-(금)-멘토링-제-2회">제 2회 </a> | 프로젝트 전반|
 
+<br>
 
 # 프론트앤드
 > 화면 설계
 - [프로토타입 (Figma)](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42Ping-Pong?node-id=0%3A1)
+
+<br> 
 
 # 백앤드
 > 개발 환경 구축
