@@ -17,8 +17,8 @@
 
 
 # 프론트앤드
-> 와이어 프레임 설계
-- [프로토타입](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42Ping-Pong?node-id=0%3A1)
+> 화면 설계
+- [프로토타입 (Figma)](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42Ping-Pong?node-id=0%3A1)
 
 # 백앤드
 > 개발 환경 구축
