@@ -16,12 +16,16 @@
 |22. 06. 03. (금)| <a href="https://github.com/42organization/42arcade/wiki/2022.-06.-03.-(금)-멘토링-제-2회">제 2회 </a> | 프로젝트 전반|
 
 # 백앤드
-- [API 문서 작성(5/27)](https://copper-way-3a6.notion.site/653a71eb5e6841ea8a2506b6ab49f0af?v=61404998906345109b7b16d6c8dcb2a3)
-- [API 문서 작성(6/2)](https://copper-way-3a6.notion.site/1cf2994ed516477e8ba464ceeb15bd64?v=3d391ac4518a4a8bb3a14e4f8419ee92)
+> API 문서 설계
+- [API 문서 정리 (05.27)](https://copper-way-3a6.notion.site/653a71eb5e6841ea8a2506b6ab49f0af?v=61404998906345109b7b16d6c8dcb2a3)
+- [API 문서 정리 (06.03)](https://copper-way-3a6.notion.site/1cf2994ed516477e8ba464ceeb15bd64?v=3d391ac4518a4a8bb3a14e4f8419ee92)
+- [API 화면별 설계 (06.03)](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84?node-id=0%3A1)
+
+<br>
+
+>  
 - [API 화면별 설계](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84?node-id=0%3A1) 
 - [DB 설계(6/3)](https://www.erdcloud.com/d/2ogNFdJab2thjDKtT)
 - [Java 코딩 컨벤션](http://developer.gaeasoft.co.kr/development-guide/java-guide/java-coding-style-guide/)
 - [Server 환경설정](https://graceful-atom-bb0.notion.site/Cloud-ea04d4bb3efa4e0c8eb97eed144d161e)
 
-# 프론트앤드
-- [프로토타입](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42Ping-Pong?node-id=0%3A1)
