@@ -21,6 +21,7 @@
 
 # 백앤드
 > 개발 환경 구축
+- [Github 공용](https://copper-way-3a6.notion.site/Git-1802e374315f4ce7a25a8c2971e8c267)
 - [Java 코딩 컨벤션](http://developer.gaeasoft.co.kr/development-guide/java-guide/java-coding-style-guide/)
 - [Server 환경설정](https://graceful-atom-bb0.notion.site/Cloud-ea04d4bb3efa4e0c8eb97eed144d161e)
 
