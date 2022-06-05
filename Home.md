@@ -8,8 +8,6 @@
 |22. 05. 31. (화)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-31.-(화)-회의록-제-5회">제 5회</a>|[기 획] - 프로토타입 공유 · 기능 상세 |
 |22. 06. 02. (목)| <a href="https://github.com/42organization/42arcade/wiki/2022.-06.-02.-(목)-회의록-제-6회">제 6회</a>|[기 획] - api 공유 |
 
-<br>
-
 # 멘토링
 |날 짜|회 차|상 담  내 용|
 |-----|---|---|
@@ -21,8 +19,6 @@
 # 프론트앤드
 > 화면 설계
 - [프로토타입 (Figma)](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42Ping-Pong?node-id=0%3A1)
-
-<br> 
 
 # 백앤드
 > 개발 환경 구축
@@ -36,8 +32,6 @@
 - [API 화면별 설계 (06.03)](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84?node-id=0%3A1)
 - [API 문서 정리 (06.03)](https://copper-way-3a6.notion.site/1cf2994ed516477e8ba464ceeb15bd64?v=3d391ac4518a4a8bb3a14e4f8419ee92)
 - [API 문서 정리 (05.27)](https://copper-way-3a6.notion.site/653a71eb5e6841ea8a2506b6ab49f0af?v=61404998906345109b7b16d6c8dcb2a3)
-
-<br>
 
 > DB 설계
 - [ERD Cloud - Table 생성 (6/3)](https://www.erdcloud.com/d/2ogNFdJab2thjDKtT)
