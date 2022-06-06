@@ -25,6 +25,7 @@
 - [Java 코딩 컨벤션](http://developer.gaeasoft.co.kr/development-guide/java-guide/java-coding-style-guide/)
 
 > API 문서 설계
+- [API 문서 정리 (06.04)](https://copper-way-3a6.notion.site/7ec0dc68dc1c4310b4eacdfc19d05f09?v=dcfc02dac6a74c07bc4827dad9b200a9)
 - [API 화면별 설계 (06.03)](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84?node-id=0%3A1)
 - [API 문서 정리 (06.03)](https://copper-way-3a6.notion.site/1cf2994ed516477e8ba464ceeb15bd64?v=3d391ac4518a4a8bb3a14e4f8419ee92)
 - [API 문서 정리 (05.27)](https://copper-way-3a6.notion.site/653a71eb5e6841ea8a2506b6ab49f0af?v=61404998906345109b7b16d6c8dcb2a3)
