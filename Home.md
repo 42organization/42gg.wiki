@@ -31,9 +31,9 @@
 - [API 문서 정리 (05.27)](https://copper-way-3a6.notion.site/653a71eb5e6841ea8a2506b6ab49f0af?v=61404998906345109b7b16d6c8dcb2a3)
 
 
-> 기능 구현
-- [Slot ](https://graceful-atom-bb0.notion.site/API-fe7e7c81b3a749289e22a6a5c7714756)
+> 기능 구현 설계
+- [Slot](https://graceful-atom-bb0.notion.site/API-fe7e7c81b3a749289e22a6a5c7714756)
 
 > DB 설계
-- [ERD Cloud - Table 생성 (6/3)](https://www.erdcloud.com/d/2ogNFdJab2thjDKtT)
+- [ERD Cloud - Table 생성 (6/3 ~)](https://www.erdcloud.com/d/2ogNFdJab2thjDKtT)
 
