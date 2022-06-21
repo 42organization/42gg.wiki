@@ -22,6 +22,8 @@
 # 프론트앤드
 > 화면 설계
 - [프로토타입 (Figma)](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42Ping-Pong?node-id=0%3A1)
+- [뷰 플로우차트 (Figma)](https://www.figma.com/file/oHkkUf37IEHpFYSGkTFNLF/42gg-flow-chart?node-id=0%3A1)
+- [화면 디자인 (Figma)](https://www.figma.com/file/gJVqP211Ujt3jgHy6u27ko/42gg-design?node-id=0%3A1)
 
 # 백앤드
 > 개발 환경 구축
