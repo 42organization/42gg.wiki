@@ -7,6 +7,8 @@
 |22. 05. 27. (금)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-27.-(금)-회의록-제-4회">제 4회</a>|[기 획] - 기능 상세 |
 |22. 05. 31. (화)| <a href="https://github.com/42organization/42arcade/wiki/2022.-05.-31.-(화)-회의록-제-5회">제 5회</a>|[기 획] - 프로토타입 공유 · 기능 상세 |
 |22. 06. 02. (목)| <a href="https://github.com/42organization/42arcade/wiki/2022.-06.-02.-(목)-회의록-제-6회">제 6회</a>|[기 획] - api 공유 |
+|22. 06. 21. (화)| <a href="https://github.com/42organization/42arcade/wiki/2022.-06.-21.-(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-7%ED%9A%8C">제 7회</a>|[회 의] - 설문조사 결과 분석 회의 |
+
 
 # 멘토링
 |날 짜|회 차|상 담  내 용|
