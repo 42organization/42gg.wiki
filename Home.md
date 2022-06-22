@@ -46,4 +46,5 @@
 > DB 설계
 - [ERD Cloud - Table 생성 (6/3 ~)](https://www.erdcloud.com/d/2ogNFdJab2thjDKtT)
 
-## 폴라베어님과의 미팅
+> 미팅
+- [폴라베어님과](https://github.com/42organization/42arcade/wiki/폴라베어님과의-미팅)
