@@ -26,7 +26,7 @@
 - [프로토타입 (Figma)](https://www.figma.com/file/sf7prt6NLaKQxc0jtbPPfO/42Ping-Pong?node-id=0%3A1)
 - [뷰 플로우차트 (Figma)](https://www.figma.com/file/oHkkUf37IEHpFYSGkTFNLF/42gg-flow-chart?node-id=0%3A1)
 - [화면 디자인 (Figma)](https://www.figma.com/file/gJVqP211Ujt3jgHy6u27ko/42gg-design?node-id=0%3A1)
-- [에러 코드 및 메시지 정리 (Notion)](https://seen-crime-5eb.notion.site/97ebabbfa0154720b0c2eaaef386d88e)
+- [에러 코드 및 메시지 정리 (git)](https://github.com/42organization/42arcade/wiki/%EC%97%90%EB%9F%AC-%EB%A9%94%EC%8B%9C%EC%A7%80-%EB%B0%8F-%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-%EC%A0%95%EB%A6%AC)
 
 # 백앤드
 > 개발 환경 구축
