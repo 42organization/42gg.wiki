@@ -32,7 +32,7 @@
 - [에러 코드 및 메시지 정리 (git)](https://github.com/42organization/42arcade/wiki/%EC%97%90%EB%9F%AC-%EB%A9%94%EC%8B%9C%EC%A7%80-%EB%B0%8F-%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-%EC%A0%95%EB%A6%AC)
 
 # 백앤드
-> 개발 환경 구축
+> 프로젝트 준비
 - [Server 환경설정](https://graceful-atom-bb0.notion.site/Cloud-ea04d4bb3efa4e0c8eb97eed144d161e)
 - [Github 사용공유](https://copper-way-3a6.notion.site/Git-1802e374315f4ce7a25a8c2971e8c267)
 - [Java 코딩 컨벤션](http://developer.gaeasoft.co.kr/development-guide/java-guide/java-coding-style-guide/)
@@ -43,8 +43,7 @@
 - [API 문서 정리 (06.03)](https://copper-way-3a6.notion.site/1cf2994ed516477e8ba464ceeb15bd64?v=3d391ac4518a4a8bb3a14e4f8419ee92)
 - [API 문서 정리 (05.27)](https://copper-way-3a6.notion.site/653a71eb5e6841ea8a2506b6ab49f0af?v=61404998906345109b7b16d6c8dcb2a3)
 
-
-> 기능 구현 설계
+> 기능 설계
 - [Slot](https://graceful-atom-bb0.notion.site/API-fe7e7c81b3a749289e22a6a5c7714756)
 
 > DB 설계
