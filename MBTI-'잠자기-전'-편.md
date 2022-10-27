@@ -47,7 +47,7 @@
 
 <br>
 
-> jihyukim (ISPJ)
+> jihyukim (ISTJ)
 ```
 - 잠자기 전, 그 날 충격적인 일, 기억남는 일을 계속 생각함.
 ```
