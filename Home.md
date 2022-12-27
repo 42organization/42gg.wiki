@@ -43,6 +43,7 @@
 - [API 문서 정리 (06.04)](https://copper-way-3a6.notion.site/7ec0dc68dc1c4310b4eacdfc19d05f09?v=dcfc02dac6a74c07bc4827dad9b200a9)
 - [API 문서 정리 (06.03)](https://copper-way-3a6.notion.site/1cf2994ed516477e8ba464ceeb15bd64?v=3d391ac4518a4a8bb3a14e4f8419ee92)
 - [API 문서 정리 (05.27)](https://copper-way-3a6.notion.site/653a71eb5e6841ea8a2506b6ab49f0af?v=61404998906345109b7b16d6c8dcb2a3)
+- [API 문서 정리 (11.06)](https://copper-way-3a6.notion.site/Api-2022-11-6-ver-f02b5692c05d4ec1bf985b39d89907d5)
 
 > 기능 설계
 - [슬롯 기능](https://graceful-atom-bb0.notion.site/API-fe7e7c81b3a749289e22a6a5c7714756)
